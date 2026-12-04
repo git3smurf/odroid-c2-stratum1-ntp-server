@@ -1,0 +1,11 @@
+[Unit]
+Description=Configure Ublox M8 for GPS+Galileo, Stationary Mode and Jamming Monitor
+Before=gpsd.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/configure-ublox.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
