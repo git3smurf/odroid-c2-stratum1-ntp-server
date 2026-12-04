@@ -1,0 +1,13 @@
+[Unit]
+Description=GPS Stratum-1 Time Server Web Dashboard
+After=network.target gpsd.service chrony.service
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/gps-timeserver-daemon
+Environment="SATINFO_ENABLED=1"
+ExecStart=/opt/gps-timeserver-daemon/target/release/gps-timeserver-daemon
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
