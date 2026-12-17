@@ -195,12 +195,11 @@ chronyc sources -v
 ### 5. Build & Run the 3D Web Dashboard
 Install the latest Rust toolchain via `rustup` and compile [gps-timeserver-daemon](https://github.com):
 
-```bash
-curl -fsSL [https://rustup.rs](https://rustup.rs) -o /tmp/rustup.sh && sh /tmp/rustup.sh -y
+```curl -fsSL https://rustup.rs -o /tmp/rustup.sh && sh /tmp/rustup.sh -y
 source /root/.cargo/env
 
 cd /opt
-git clone [https://github.com](https://github.com)
+git clone https://github.com/JackStromberg/gps-timeserver-daemon.git
 cd gps-timeserver-daemon
 cargo build --release
 ```
