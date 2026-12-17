@@ -1,6 +1,4 @@
 #!/bin/bash
-systemctl stop gpsd.socket gpsd.service
-sleep 1
 ubxtool -f /dev/ttyAML1 -s 9600 -P 18.00 -d GLONASS
 sleep 1
 ubxtool -f /dev/ttyAML1 -s 9600 -P 18.00 -p NMEA410
@@ -17,4 +15,4 @@ ubxtool -f /dev/ttyAML1 -s 9600 -P 18.00 -e MON-HW
 sleep 1
 ubxtool -f /dev/ttyAML1 -s 9600 -P 18.00 -p SAVE
 sleep 1
-systemctl start gpsd.service
+exit 0
